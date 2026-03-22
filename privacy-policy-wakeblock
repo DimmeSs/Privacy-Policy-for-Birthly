@@ -1,0 +1,129 @@
+Privacy Policy for WakeBlock
+
+Last updated: March 22, 2026
+
+This Privacy Policy describes how WakeBlock handles information when You use the Application and explains Your privacy rights.
+
+WakeBlock is designed to block access to the phone during selected hours and unlock it using a QR code or NFC tag.
+
+WakeBlock does not require an account and does not intentionally collect personal data such as Your name, email address, contacts, messages, photos, or precise location. Most WakeBlock settings and related data are stored locally on Your device.
+
+By using the Application, You agree to the handling of information in accordance with this Privacy Policy.
+
+Interpretation and Definitions
+Interpretation
+
+The words of which the initial letter is capitalized have meanings defined under the following conditions. These definitions shall have the same meaning regardless of whether they appear in singular or plural.
+
+Definitions
+
+For the purposes of this Privacy Policy:
+
+Application refers to WakeBlock, the software program provided by the developer.
+
+Company (referred to as either "the Company", "We", "Us" or "Our" in this Privacy Policy) refers to WakeBlock.
+
+Country refers to: Poland
+
+Device means any device that can access the Application, such as a cellphone or tablet.
+
+Personal Data means any information that relates to an identified or identifiable individual.
+
+Service refers to the Application.
+
+You means the individual accessing or using the Application.
+
+Collecting and Using Information
+Personal Data
+
+WakeBlock does not require You to create an account and does not intentionally collect personal data such as Your name, email address, contacts, messages, photos, or precise location as part of its core functionality.
+
+Information Processed Locally on Your Device
+
+WakeBlock may process or store certain information locally on Your Device in order to provide its features. This may include:
+
+Your selected block schedule
+Your chosen allowed apps
+Your selected app language
+WakeBlock QR or NFC profile values needed for local unlock logic
+Basic onboarding completion state
+
+This information is stored locally using app storage on Your Device and is not uploaded by WakeBlock as part of normal app use.
+
+Permissions and Why They Are Used
+
+WakeBlock uses certain Android permissions only to provide its blocking, QR, NFC, scheduling, and accessibility-related features.
+
+Camera
+
+The camera is used only for scanning WakeBlock QR codes. Camera frames are processed on the Device and are not uploaded by WakeBlock.
+
+NFC
+
+NFC is used to read, write, validate, and clear WakeBlock NFC tags. NFC data is handled locally on the Device.
+
+Accessibility Service
+
+WakeBlock uses an Android accessibility service to keep the blocker visible during configured block hours, allow selected apps, and reduce the ability to bypass the lock flow on normal Android devices.
+
+Accessibility event data is processed locally on the Device and is used only for the app's blocking behavior. WakeBlock does not use accessibility access for advertising, analytics profiling, or selling data.
+
+Installed Apps / Package Visibility
+
+WakeBlock reads the list of launchable apps on the Device so that You can choose which apps remain reachable during blocked hours. This information is used locally inside the Application.
+
+Exact Alarms and Boot Events
+
+WakeBlock uses alarm scheduling and boot or time-change events to restore and trigger block windows reliably after a restart, reboot, or time change.
+
+Data Sharing
+
+WakeBlock does not sell Your personal data and does not intentionally share Your private information with third parties as part of its core functionality.
+
+If You choose to open external links, such as PayPal or Google Play pages, You leave WakeBlock and the privacy practices of those third-party services apply separately.
+
+Ads and Payments
+
+At the time of this Privacy Policy, WakeBlock does not require payment to use its core features.
+
+Optional support links may open external services such as PayPal or Google Play.
+
+If rewarded ads or additional support features are added in the future, this Privacy Policy will be updated accordingly.
+
+Data Retention and Deletion
+
+WakeBlock stores most app data locally on Your Device.
+
+You can remove this data by uninstalling the Application or clearing the app's storage in Android settings.
+
+Security
+
+The security of Your information is important to Us. Because WakeBlock stores most data locally on Your Device, the security of that data also depends on the security settings and protections available on Your Device and Android system.
+
+While We aim to minimize data handling and keep processing local where possible, no method of electronic storage can be guaranteed to be completely secure.
+
+Children's Privacy
+
+WakeBlock is not specifically directed to children.
+
+If You believe the Application is handling information in a way that creates a child privacy concern, please contact the developer using the contact details provided in the Google Play listing.
+
+Links to Other Websites
+
+The Application may contain links to external websites or services that are not operated by Us.
+
+If You click on a third-party link, You will be directed to that third party's site. We strongly advise You to review the privacy policy of every site You visit.
+
+We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+
+Changes to this Privacy Policy
+
+We may update this Privacy Policy from time to time.
+
+The latest version should be made available through the current policy URL linked from the app's Google Play listing.
+
+You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on that page.
+
+Contact Us
+
+If You have any questions about this Privacy Policy, please use the developer contact details listed on the WakeBlock Google Play page.
